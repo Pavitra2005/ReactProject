@@ -1,0 +1,78 @@
+.Dinner{
+    text-align: center;
+  }
+   h1 {
+    text-align: center;
+    font-size: 2.5em;
+    margin-bottom: 20px;
+    color: #333;
+  }
+  .recipe-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  
+  .recipe-card {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 16px;
+    max-width: 200px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  .recipe-image {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+  }
+  
+
+
+
+
+/* Media Queries for Mobile */
+@media (max-width: 768px) {
+  .recipe-list {
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); /* Smaller cards on tablets */
+  }
+
+  .recipe-card {
+    width: 100%;
+  }
+
+  h1 {
+    font-size: 1.5rem; /* Smaller header font size for tablets */
+  }
+
+  h3 {
+    font-size: 1.1rem; /* Smaller recipe title font size for tablets */
+  }
+
+  p {
+    font-size: 0.95rem; /* Adjust paragraph font size for tablets */
+  }
+}
+
+@media (max-width: 480px) {
+  .recipe-list {
+    grid-template-columns: 1fr; /* Single column grid layout for small mobile screens */
+  }
+
+  .recipe-card {
+    width: 100%;
+  }
+
+  h1 {
+    font-size: 1.2rem; /* Smaller header font size for small mobile screens */
+  }
+
+  h3 {
+    font-size: 1rem; /* Smaller recipe title font size for small mobile screens */
+  }
+
+  p {
+    font-size: 0.85rem; /* Further reduce paragraph text for small mobile screens */
+  }
+}

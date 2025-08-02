@@ -1,0 +1,63 @@
+.reg-heading {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 24px;
+    font-weight: bold;
+  }
+  
+  .reg-container {
+    max-width: 400px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  .reg-label {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 16px;
+    font-weight: bold;
+  }
+  
+  .reg-name {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
+  
+  .reg-btn {
+    background-color: #4CAF50;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  .reg-btn:hover {
+    background-color: #3e8e41;
+  }
+  
+  .error-message {
+    color: #f00;
+    font-size: 14px;
+    margin-bottom: 10px;
+  }
+
+
+  @media (max-width: 500px) {
+    .reg-container {
+      margin: 20px auto;
+      padding: 10px;
+    }
+    .reg-name {
+      width: 100%;
+      padding: 5px;
+      margin-bottom: 10px;
+    }
+  }
